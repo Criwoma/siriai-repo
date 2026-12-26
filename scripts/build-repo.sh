@@ -3,7 +3,7 @@ set -euo pipefail
 
 VERSION="1.2.0"
 DEB="pool/main/c/com.siriai.app/SiriAIApp_${VERSION}_iphoneos-arm.deb"
-BASE_URL="https://criwoma.github.io/siriai-repo"
+BASE_URL="https://cdn.jsdelivr.net/gh/Criwoma/siriai-repo@gh-pages"
 
 if [ ! -f "$DEB" ]; then
   echo "missing $DEB"
