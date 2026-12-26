@@ -8,16 +8,16 @@ Components: main
 Description: Crimowa的源 · Siri AI Cydia Repo
 Homepage: https://criwoma.github.io/siriai-repo/
 Icon: https://criwoma.github.io/siriai-repo/CydiaIcon.png
-Date: Sat, 26 Dec 2026 14:20:34 +0000
+Date: Sat, 26 Dec 2026 15:02:56 GMT
 MD5Sum:
- e16048ce5a6a1c96b5ab173d389f4940 1838 Packages
- 7aa25359397a552cb9ccc0544962f32f 1073 Packages.gz
- 4468018cf6aabb66adbb29215b5f1e49 1181 Packages.bz2
+ 6821eb3504c1b334d41594c3a936a7f7 958248 pool/main/c/com.siriai.app/SiriAIApp_1.2.1_iphoneos-arm.deb
+ cf4bf0dfcd6c63fdab66a6b30b721730 14664 pool/main/c/com.siriai.filescan/SiriAIFilePlugin_1.0.0_iphoneos-arm.deb
+ feb04d1fb34dae01484a0d6c8fe84ee4 14638 pool/main/c/com.crimowa.stackedswitcher/StackedSwitcher_1.0.0_iphoneos-arm.deb
+ 90c6f3fba27a5127481e8746444bfe12 1556 Packages.gz
+ 69586a1258b18e6a4a9b84ead403d700 1586 Packages.bz2
 SHA1:
- 2b1db5ea6784356ea507c882686929bc19dd07de 1838 Packages
- 58bd7da52500d62f9cf47c91bc0f3f8578bc14cf 1073 Packages.gz
- 5304b6cbf319f5e7c0732b6449cada6317867f58 1181 Packages.bz2
+ 6eb67bfe0f84366cd64827a2bff01cd451b8d2ee 1556 Packages.gz
+ b41cdb511ad50c1810d85707b71ea3d576da1e2f 1586 Packages.bz2
 SHA256:
- 2f04255a6737cee2544c2964457274842d2557fb5d5c0c8fd16b7f4425f1d61f 1838 Packages
- a71d8429f4092616dcee4c6fa4f7aa625421d4cee22b7d3af968e3b90bab282a 1073 Packages.gz
- 853a65e021a4c2c70aedeb3661d75fef734c3ec013f0f27f693c88d29a7f2c15 1181 Packages.bz2
+ 20d52f1252c3022b63a3619d1843a94dfc60ae1156524cd55bb3d623e92a1b22 1556 Packages.gz
+ 8391a2a034fb9843c0501d916ecacbc6302419144cb61e18c6e6793fd202a06f 1586 Packages.bz2
