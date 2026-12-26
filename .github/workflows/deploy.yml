@@ -26,8 +26,8 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p pool/main/c/com.siriai.app icons
-          curl -fL --retry 3 --retry-delay 5 -o pool/main/c/com.siriai.app/SiriAIApp_1.2.0_iphoneos-arm.deb "https://litter.catbox.moe/iksdxr.deb"
-          echo "4ccecfe139f40f8f36d2030920299fe3b53ed8f9f0b81c0c4b600244bfe8f752  pool/main/c/com.siriai.app/SiriAIApp_1.2.0_iphoneos-arm.deb" | sha256sum -c -
+          curl -fL --retry 3 --retry-delay 5 -o pool/main/c/com.siriai.app/SiriAIApp_1.2.0_iphoneos-arm.deb "https://litter.catbox.moe/457e4g.deb"
+          echo "adb933ca7045cb462f7ac39421c2e226f16aca14d471465adb3620b5497df0f8  pool/main/c/com.siriai.app/SiriAIApp_1.2.0_iphoneos-arm.deb" | sha256sum -c -
           curl -fL --retry 3 --retry-delay 5 -o /tmp/icon.png "https://litter.catbox.moe/9077xa.png"
           if command -v convert >/dev/null 2>&1; then
             convert /tmp/icon.png -resize 512x512 CydiaIcon.png
