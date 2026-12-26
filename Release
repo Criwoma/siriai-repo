@@ -1,23 +1,23 @@
-Origin: Siri AI
-Label: Siri AI
+Origin: Crimowa的源
+Label: Crimowa的源
 Suite: stable
 Version: 1.2.1
 Codename: ios
 Architectures: iphoneos-arm
 Components: main
-Description: Siri AI Cydia Repo
-Homepage: https://cdn.jsdelivr.net/gh/Criwoma/siriai-repo@gh-pages/
-Icon: https://cdn.jsdelivr.net/gh/Criwoma/siriai-repo@gh-pages/CydiaIcon.png
-Date: Sat, 26 Dec 2026 11:34:22 +0000
+Description: Crimowa的源 · Siri AI Cydia Repo
+Homepage: https://criwoma.github.io/siriai-repo/
+Icon: https://criwoma.github.io/siriai-repo/CydiaIcon.png
+Date: Sat, 26 Dec 2026 14:20:34 +0000
 MD5Sum:
- 6de6d1005a2d33492279eb66f6b01de9 1914 Packages
- 449f281134b1df2a50e44f0c7a551458 1089 Packages.gz
- f54d316e7731a768f303175ec7cf5f24 1199 Packages.bz2
+ e16048ce5a6a1c96b5ab173d389f4940 1838 Packages
+ 7aa25359397a552cb9ccc0544962f32f 1073 Packages.gz
+ 4468018cf6aabb66adbb29215b5f1e49 1181 Packages.bz2
 SHA1:
- dce455ed2db70be11f9448eff109a894a736c1b1 1914 Packages
- bdccfc709be6bf273d65bdaea1888dd8319376c5 1089 Packages.gz
- 9e76a4707280bd444cddebb5f6724cb1bd6eec71 1199 Packages.bz2
+ 2b1db5ea6784356ea507c882686929bc19dd07de 1838 Packages
+ 58bd7da52500d62f9cf47c91bc0f3f8578bc14cf 1073 Packages.gz
+ 5304b6cbf319f5e7c0732b6449cada6317867f58 1181 Packages.bz2
 SHA256:
- 8286e136569b4e638a9722a77dc3a767b4ad0174b22d41379c7514784444b8a1 1914 Packages
- c553a6bec1025635be1645eae076590104cf70964a3abe5856f5a0db3921e818 1089 Packages.gz
- d3f07800698e8ae2783364220440edba0267a5ebe1eb86679454b616f30a6453 1199 Packages.bz2
+ 2f04255a6737cee2544c2964457274842d2557fb5d5c0c8fd16b7f4425f1d61f 1838 Packages
+ a71d8429f4092616dcee4c6fa4f7aa625421d4cee22b7d3af968e3b90bab282a 1073 Packages.gz
+ 853a65e021a4c2c70aedeb3661d75fef734c3ec013f0f27f693c88d29a7f2c15 1181 Packages.bz2

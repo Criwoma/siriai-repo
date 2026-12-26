@@ -3,13 +3,13 @@ Name: Siri AI
 Version: 1.2.1
 Architecture: iphoneos-arm
 Description: Siri AI 独立应用（1.2.1）：设置重排为 Token 分组 / 模型与对话 / 本地模型 / 语音与朗读 / 功能 / 文件与安全；点击 Token 分组右侧三条杠进入分组设置；新对话欢迎页举例点击自动发送；生成回复时仍可操作侧边栏、设置、文件与上传；修复默认模型输入框缺字与安全区过度留白；内嵌全盘访问插件（com.siriai.filescan）并支持跳转 Cydia 安装。
-Homepage: https://cdn.jsdelivr.net/gh/Criwoma/siriai-repo@gh-pages/
+Homepage: https://criwoma.github.io/siriai-repo/
 Maintainer: Siri AI
 Author: Siri AI
 Section: Applications
 Depends: firmware (>= 7.0)
 Installed-Size: 1260
-Icon: https://cdn.jsdelivr.net/gh/Criwoma/siriai-repo@gh-pages/icons/com.siriai.app.png
+Icon: https://criwoma.github.io/siriai-repo/icons/com.siriai.app.png
 Filename: pool/main/c/com.siriai.app/SiriAIApp_1.2.1_iphoneos-arm.deb
 Size: 914136
 MD5sum: 8bd1acb31da45b8f5e476dd5cc4b17a6
@@ -21,13 +21,13 @@ Name: Siri AI 全盘文件插件
 Version: 1.0.0
 Architecture: iphoneos-arm
 Description: Siri AI 的越狱全盘访问插件：安装后由 root 文件服务（/usr/libexec/siriai-filed）为 Siri AI 提供全盘目录扫描、浏览与删除能力；删除等危险操作仍受应用内审阅模式保护。
-Homepage: https://cdn.jsdelivr.net/gh/Criwoma/siriai-repo@gh-pages/
+Homepage: https://criwoma.github.io/siriai-repo/
 Maintainer: Siri AI
 Author: Siri AI
 Section: Tweaks
 Depends: firmware (>= 7.0), mobilesubstrate
 Installed-Size: 120
-Icon: https://cdn.jsdelivr.net/gh/Criwoma/siriai-repo@gh-pages/icons/com.siriai.app.png
+Icon: https://criwoma.github.io/siriai-repo/icons/com.siriai.app.png
 Filename: pool/main/c/com.siriai.filescan/SiriAIFilePlugin_1.0.0_iphoneos-arm.deb
 Size: 14664
 MD5sum: cf4bf0dfcd6c63fdab66a6b30b721730
