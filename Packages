@@ -2,7 +2,7 @@ Package: com.siriai.app
 Name: Siri AI
 Version: 1.2.1
 Architecture: iphoneos-arm
-Description: Siri AI 独立应用（1.2.1）：支持多 AI 协议、思考过程实时展开、多对话与附件查看；Token 分组与分组设置；本地模型扩展为 feng-30m、TinyStories 15M/20M/260K/42M 五个可选小模型；思考等级按当前模型适配（仅服务器明确返回档位才使用，否则自动）；新增常见 AI API 错误自动识别与排错指南；默认系统提示词升级为英文并强化技能调用；修复打开应用技能误报不存在并支持模糊匹配；重做技能界面并支持用户自建 Skill；本地模型下尝试操作手机时弹窗拦截；优化设置页与模型思考页返回卡顿。
+Description: Siri AI 独立应用（1.2.1）：支持多 AI 协议、思考过程实时展开、多对话与附件查看；Token 分组与分组设置；本地模型扩展为 feng-30m、TinyStories 15M/20M/260K/42M 五个可选小模型；思考等级按当前模型适配（仅服务器明确返回档位才使用，否则自动）；新增常见 AI API 错误自动识别与排错指南；默认系统提示词升级为英文并强化技能调用；修复打开应用技能误报不存在并支持模糊匹配；重做技能界面并支持用户自建 Skill；本地模型下尝试操作手机时弹窗拦截；优化设置页与模型思考页返回卡顿；思考参数不被支持时自动改为「自动」并重试，限流/额度用尽等错误显示「重试」按钮。
 Homepage: https://criwoma.github.io/siriai-repo/
 Maintainer: Siri AI
 Author: Siri AI
@@ -11,10 +11,10 @@ Depends: firmware (>= 7.0)
 Installed-Size: 2157
 Icon: https://criwoma.github.io/siriai-repo/icons/com.siriai.app.png
 Filename: pool/main/c/com.siriai.app/SiriAIApp_1.2.1_iphoneos-arm.deb
-Size: 958248
-MD5sum: 6821eb3504c1b334d41594c3a936a7f7
-SHA1: 1efbf3b4b06317e010780436319950b741fb9545
-SHA256: a5e09fb193a1006c25ab379313624c593e3bc8db05ef799dae53c9a91febf596
+Size: 962068
+MD5sum: 55436596be573cd7002cd603fd2861e7
+SHA1: 14de0382216a9b9b720605989cb33f478f6039fe
+SHA256: d7373d5c0e5cde65eaca12d46907f04483d93c0fdcaf7d54c22991937f02550f
 
 Package: com.siriai.filescan
 Name: Siri AI 全盘文件插件
