@@ -1,4 +1,4 @@
-name: Build and Deploy Cydia Repo
+name: Build and Publish Cydia Repo
 
 on:
   push:
@@ -15,11 +15,8 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  build-deploy:
+  build-publish:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -44,32 +41,21 @@ jobs:
         id: build
         run: bash scripts/build-repo.sh
 
-      - name: Ensure Pages enabled
-        id: pages
-        continue-on-error: true
+      - name: Publish to gh-pages branch
+        id: deploy
         run: |
-          set +e
-          code=$(curl -sS -o /tmp/pages.json -w "%{http_code}" -X POST \
-            -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" \
-            -H "Accept: application/vnd.github+json" \
-            "https://api.github.com/repos/${{ github.repository }}/pages" \
-            -d '{"build_type":"workflow"}')
-          echo "pages_api_http=$code"
-          cat /tmp/pages.json || true
-
-      - name: Configure Pages
-        id: configure
-        uses: actions/configure-pages@v5
-
-      - name: Upload Pages artifact
-        id: upload
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: .
-
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+          set -euo pipefail
+          rm -rf /tmp/site && mkdir -p /tmp/site
+          cp index.html Packages Packages.gz Packages.bz2 Release CydiaIcon.png /tmp/site/
+          cp -r icons pool /tmp/site/
+          cd /tmp/site
+          git init -q
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q -b gh-pages
+          git add -A
+          git commit -q -m "Publish Siri AI Cydia repo 1.2.0"
+          git push --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/gh-pages
 
       - name: Report status to status-log branch
         if: always()
@@ -83,13 +69,9 @@ jobs:
             echo "job=${{ job.status }}"
             echo "download=${{ steps.download.outcome }}"
             echo "build=${{ steps.build.outcome }}"
-            echo "pages=${{ steps.pages.outcome }}"
-            echo "configure=${{ steps.configure.outcome }}"
-            echo "upload=${{ steps.upload.outcome }}"
-            echo "deploy=${{ steps.deployment.outcome }}"
+            echo "deploy=${{ steps.deploy.outcome }}"
             echo "commit=${{ github.sha }}"
             echo "run_id=${{ github.run_id }}"
-            echo "pages_api=$(tr '\n' ' ' < /tmp/pages.json 2>/dev/null | head -c 400)"
           } > deploy-status.txt
           git add deploy-status.txt
           git commit -m "Update deploy status"
