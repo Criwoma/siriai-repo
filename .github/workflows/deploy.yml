@@ -55,7 +55,9 @@ jobs:
           git checkout -q -b gh-pages
           git add -A
           git commit -q -m "Publish Siri AI Cydia repo 1.2.0"
+          git tag -f v1.2.0
           git push --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/gh-pages
+          git push --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" refs/tags/v1.2.0
 
       - name: Report status to status-log branch
         if: always()
