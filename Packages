@@ -1,0 +1,18 @@
+Package: com.siriai.app
+Name: Siri AI
+Version: 1.2.0
+Architecture: iphoneos-arm
+Description: Siri AI 独立应用 - 自带录音和语音识别、聊天问答、多 Token 分组并存（慢响应切换 / 余额不足自动切换）、Token 加密存储与防复制、支持 17 种主流 AI 服务商/协议，内置操作手机与联网搜索技能，可选 feng-30m 与原 TinyStories 15M 两种离线本地模型。
+Homepage: https://cdn.jsdelivr.net/gh/Criwoma/siriai-repo@gh-pages/
+Maintainer: Siri AI
+Author: Siri AI
+Section: Applications
+Depends: firmware (>= 7.0)
+Installed-Size: 1160
+Icon: https://cdn.jsdelivr.net/gh/Criwoma/siriai-repo@gh-pages/icons/com.siriai.app.png
+Filename: pool/main/c/com.siriai.app/SiriAIApp_1.2.0_iphoneos-arm.deb
+Size: 657738
+MD5sum: 74429887eb07c61b25253ca437b967a5
+SHA1: 16d668787386c819e6df757ae24ea37f3acdfe5f
+SHA256: adb933ca7045cb462f7ac39421c2e226f16aca14d471465adb3620b5497df0f8
+
