@@ -1,18 +1,35 @@
 Package: com.siriai.app
 Name: Siri AI
-Version: 1.2.0
+Version: 1.2.1
 Architecture: iphoneos-arm
-Description: Siri AI 独立应用 - 自带录音和语音识别、聊天问答、多 Token 分组并存（慢响应切换 / 余额不足自动切换）、Token 加密存储与防复制、支持 17 种主流 AI 服务商/协议，内置操作手机与联网搜索技能，可选 feng-30m 与原 TinyStories 15M 两种离线本地模型。
+Description: Siri AI 独立应用（1.2.1）：设置重排为 Token 分组 / 模型与对话 / 本地模型 / 语音与朗读 / 功能 / 文件与安全；点击 Token 分组右侧三条杠进入分组设置；新对话欢迎页举例点击自动发送；生成回复时仍可操作侧边栏、设置、文件与上传；修复默认模型输入框缺字与安全区过度留白；内嵌全盘访问插件（com.siriai.filescan）并支持跳转 Cydia 安装。
 Homepage: https://cdn.jsdelivr.net/gh/Criwoma/siriai-repo@gh-pages/
 Maintainer: Siri AI
 Author: Siri AI
 Section: Applications
 Depends: firmware (>= 7.0)
-Installed-Size: 1160
+Installed-Size: 1260
 Icon: https://cdn.jsdelivr.net/gh/Criwoma/siriai-repo@gh-pages/icons/com.siriai.app.png
-Filename: pool/main/c/com.siriai.app/SiriAIApp_1.2.0_iphoneos-arm.deb
-Size: 657738
-MD5sum: 74429887eb07c61b25253ca437b967a5
-SHA1: 16d668787386c819e6df757ae24ea37f3acdfe5f
-SHA256: adb933ca7045cb462f7ac39421c2e226f16aca14d471465adb3620b5497df0f8
+Filename: pool/main/c/com.siriai.app/SiriAIApp_1.2.1_iphoneos-arm.deb
+Size: 914136
+MD5sum: 8bd1acb31da45b8f5e476dd5cc4b17a6
+SHA1: 89c710d3b8aeddd7e7fcff8c5e772d9b9452f2c7
+SHA256: b0fb04a0ea69c4d9db11f82a6434828697b2b7d5e3a6e8ca6ab5830d37bdca56
 
+Package: com.siriai.filescan
+Name: Siri AI 全盘文件插件
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Siri AI 的越狱全盘访问插件：安装后由 root 文件服务（/usr/libexec/siriai-filed）为 Siri AI 提供全盘目录扫描、浏览与删除能力；删除等危险操作仍受应用内审阅模式保护。
+Homepage: https://cdn.jsdelivr.net/gh/Criwoma/siriai-repo@gh-pages/
+Maintainer: Siri AI
+Author: Siri AI
+Section: Tweaks
+Depends: firmware (>= 7.0), mobilesubstrate
+Installed-Size: 120
+Icon: https://cdn.jsdelivr.net/gh/Criwoma/siriai-repo@gh-pages/icons/com.siriai.app.png
+Filename: pool/main/c/com.siriai.filescan/SiriAIFilePlugin_1.0.0_iphoneos-arm.deb
+Size: 14664
+MD5sum: cf4bf0dfcd6c63fdab66a6b30b721730
+SHA1: f172a9ce80a85f8bbd33c8831a372c04d87b1b0e
+SHA256: 750622682131e73ef817f854ed429e0613104231ae14d46e3fd0d371c4ab241f

@@ -1,23 +1,23 @@
 Origin: Siri AI
 Label: Siri AI
 Suite: stable
-Version: 1.2.0
+Version: 1.2.1
 Codename: ios
 Architectures: iphoneos-arm
 Components: main
 Description: Siri AI Cydia Repo
 Homepage: https://cdn.jsdelivr.net/gh/Criwoma/siriai-repo@gh-pages/
 Icon: https://cdn.jsdelivr.net/gh/Criwoma/siriai-repo@gh-pages/CydiaIcon.png
-Date: Sat, 26 Dec 2026 10:06:40 +0000
+Date: Sat, 26 Dec 2026 11:34:22 +0000
 MD5Sum:
- c7424092f9cf0b3c149326520b7d3d26 925 Packages
- 4f909e7a375833abaae7229b81853984 711 Packages.gz
- e793b4f654a6ebdd58f1ec55d334247e 778 Packages.bz2
+ 6de6d1005a2d33492279eb66f6b01de9 1914 Packages
+ 449f281134b1df2a50e44f0c7a551458 1089 Packages.gz
+ f54d316e7731a768f303175ec7cf5f24 1199 Packages.bz2
 SHA1:
- 822958dcb53457aa8e9816a52df5e891f4059559 925 Packages
- 65de12ef19dbcf4d11f5e8bd5a5ca17b59dfcaa0 711 Packages.gz
- e2152e57058a3d5520adf016300c6f7bbae8fb46 778 Packages.bz2
+ dce455ed2db70be11f9448eff109a894a736c1b1 1914 Packages
+ bdccfc709be6bf273d65bdaea1888dd8319376c5 1089 Packages.gz
+ 9e76a4707280bd444cddebb5f6724cb1bd6eec71 1199 Packages.bz2
 SHA256:
- 8ec046374762bcf1fedb7db4ca0e3c0a5529991c2b3f7b4fc2be7ea4b14aa8f9 925 Packages
- e29bf602c1d4b379fd1575480aa682617bc4a1456344568cbc2ce8b4fce7416c 711 Packages.gz
- f53f017d14b00fdf526cd62e067bf10dba21e8a5b7f4239555d33aaf8e48f7d9 778 Packages.bz2
+ 8286e136569b4e638a9722a77dc3a767b4ad0174b22d41379c7514784444b8a1 1914 Packages
+ c553a6bec1025635be1645eae076590104cf70964a3abe5856f5a0db3921e818 1089 Packages.gz
+ d3f07800698e8ae2783364220440edba0267a5ebe1eb86679454b616f30a6453 1199 Packages.bz2
