@@ -1,0 +1,57 @@
+name: Build and Deploy Cydia Repo
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Download package and icon
+        run: |
+          set -euo pipefail
+          mkdir -p pool/main/c/com.siriai.app icons
+          curl -fL --retry 3 --retry-delay 5 -o pool/main/c/com.siriai.app/SiriAIApp_1.2.0_iphoneos-arm.deb "https://litter.catbox.moe/iksdxr.deb"
+          echo "4ccecfe139f40f8f36d2030920299fe3b53ed8f9f0b81c0c4b600244bfe8f752  pool/main/c/com.siriai.app/SiriAIApp_1.2.0_iphoneos-arm.deb" | sha256sum -c -
+          curl -fL --retry 3 --retry-delay 5 -o /tmp/icon.png "https://litter.catbox.moe/9077xa.png"
+          if command -v convert >/dev/null 2>&1; then
+            convert /tmp/icon.png -resize 512x512 CydiaIcon.png
+            convert /tmp/icon.png -resize 128x128 icons/com.siriai.app.png
+          else
+            cp /tmp/icon.png CydiaIcon.png
+            cp /tmp/icon.png icons/com.siriai.app.png
+          fi
+
+      - name: Build APT repository metadata
+        run: bash scripts/build-repo.sh
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
