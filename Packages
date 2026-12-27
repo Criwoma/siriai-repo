@@ -11,10 +11,10 @@ Depends: firmware (>= 7.0)
 Installed-Size: 2157
 Icon: https://criwoma.github.io/siriai-repo/icons/com.siriai.app.png
 Filename: pool/main/c/com.siriai.app/SiriAIApp_1.4.0_iphoneos-arm.deb
-Size: 1112908
-MD5sum: 9bba3f50a345dd2c5ae02f53aacdf1d9
-SHA1: f9ab2bdbd1b0f27decfcc6cfdd144664811ecb89
-SHA256: 1fd58e21291ff295c6a7d33633a88eb6aa3b5063e9c61efe5bec1edc03717e19
+Size: 1112936
+MD5sum: 144db9437d11f66bec913c1479e9f339
+SHA1: a6a39c7ebb41303ff12de137d1a9d3b0d2b0ebed
+SHA256: a252bc152247a11bb3c524132bad92bcd366d1cdf42603a4aeede2e600ce6096
 
 Package: com.siriai.filescan
 Name: Siri AI 全盘文件插件
