@@ -8,25 +8,28 @@ Components: main
 Description: Crimowa的源 · Siri AI Cydia Repo
 Homepage: https://criwoma.github.io/siriai-repo/
 Icon: https://criwoma.github.io/siriai-repo/CydiaIcon.png
-Date: Sun, 27 Dec 2026 01:29:06 GMT
+Date: Fri, 01 Jan 2027 07:37:03 +0000
 MD5Sum:
+ 33093b3c57fc316d6bc7ea02316a067f 2919 Packages
+ d8b6386fba9f3a0aa5ab7fc6d110bd1a 1656 Packages.gz
+ d5a678c091606eb481237bbb866c90bb 1681 Packages.bz2
+ ab931685495a30ba6bcceb8c16352252 20962 pool/main/c/com.crimowa.stackedswitcher/StackedSwitcher_1.1.0_iphoneos-arm.deb
  144db9437d11f66bec913c1479e9f339 1112936 pool/main/c/com.siriai.app/SiriAIApp_1.4.0_iphoneos-arm.deb
  cf4bf0dfcd6c63fdab66a6b30b721730 14664 pool/main/c/com.siriai.filescan/SiriAIFilePlugin_1.0.0_iphoneos-arm.deb
  feb04d1fb34dae01484a0d6c8fe84ee4 14638 pool/main/c/com.crimowa.stackedswitcher/StackedSwitcher_1.0.0_iphoneos-arm.deb
- 4c244b9d5d00f7a2632081662ef25e4d 2717 Packages
- 9d895dc48845f980685d790a9f7f5f1b 1505 Packages.gz
- 4d092f1d672753556ae3b2c9ae1cd5a9 1574 Packages.bz2
 SHA1:
+ e3a05b8d5318a58f79f9412297e25e32bb48c84f 2919 Packages
+ ea21f5460d985ddeb2a584204da173179a89bc2d 1656 Packages.gz
+ 1c9ad46b9d4f221049d2616be1be1f842087c568 1681 Packages.bz2
+ ace1a5687349ba59476814c78543ed9714b590d7 20962 pool/main/c/com.crimowa.stackedswitcher/StackedSwitcher_1.1.0_iphoneos-arm.deb
  a6a39c7ebb41303ff12de137d1a9d3b0d2b0ebed 1112936 pool/main/c/com.siriai.app/SiriAIApp_1.4.0_iphoneos-arm.deb
  f172a9ce80a85f8bbd33c8831a372c04d87b1b0e 14664 pool/main/c/com.siriai.filescan/SiriAIFilePlugin_1.0.0_iphoneos-arm.deb
  017a4ab0f77a3f24761c3e5da758c8427cc8ccb3 14638 pool/main/c/com.crimowa.stackedswitcher/StackedSwitcher_1.0.0_iphoneos-arm.deb
- e03dc98f41b185e1f93a53cd85f4d0aa58c858db 2717 Packages
- 5ef518a27b78518c60a17a63e9b0fa97ec20ae4b 1505 Packages.gz
- 0b2d7f75ca6357f4e834c4068f721ee5267cb504 1574 Packages.bz2
 SHA256:
+ e9acd4e3e72dd7dea31ff4cd2e65ff8e86f575d8a227bb69c478fed534f2b540 2919 Packages
+ be8faaa2c0d142a72e8a26912b4ffc489d1f7b10798be58fc8d094fd29f71946 1656 Packages.gz
+ 3fb792d1b0e760e1605ef7e3a4be9442fcedc5724e03344e096fced817f81daa 1681 Packages.bz2
+ 25301a797ab7960a253edb10b47536b1546d51742326951755511835ed04662b 20962 pool/main/c/com.crimowa.stackedswitcher/StackedSwitcher_1.1.0_iphoneos-arm.deb
  a252bc152247a11bb3c524132bad92bcd366d1cdf42603a4aeede2e600ce6096 1112936 pool/main/c/com.siriai.app/SiriAIApp_1.4.0_iphoneos-arm.deb
  750622682131e73ef817f854ed429e0613104231ae14d46e3fd0d371c4ab241f 14664 pool/main/c/com.siriai.filescan/SiriAIFilePlugin_1.0.0_iphoneos-arm.deb
  5f5d84c5a8e3b1b111c6b940dad5be39548ef24445950a0714721fe8dd9ee636 14638 pool/main/c/com.crimowa.stackedswitcher/StackedSwitcher_1.0.0_iphoneos-arm.deb
- 8427b78be55344ad27f5f5885a74480d08167d36770bf8792974d33573c1e4b6 2717 Packages
- 6dbfb1bfaaa7a6a45e0d8c4e06bdcb5bfa91408dbb5c0b818f572e79e1117506 1505 Packages.gz
- 9053fb425670e3278106e1fae573b8041ccfa63f7bc6a2b1e407f38648c864b2 1574 Packages.bz2

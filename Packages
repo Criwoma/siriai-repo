@@ -36,17 +36,17 @@ SHA256: 750622682131e73ef817f854ed429e0613104231ae14d46e3fd0d371c4ab241f
 
 Package: com.crimowa.stackedswitcher
 Name: 堆叠后台
-Version: 1.0.0
+Version: 1.1.0
 Architecture: iphoneos-arm
-Description: 把 iOS 7 的应用切换器从平铺卡片改为 iOS 9 风格的堆叠卡片：卡片缩小并前后错叠，应用图标与名称移到卡片上方，隐藏原来的底部图标栏。安装后注销生效。
+Description: 把 iOS 7 的应用切换器重做为 iOS 9 风格的堆叠卡片：卡片竖向铺满约 86% 屏高、横向按屏幕比例裁切并保留约 58% 屏宽，相邻卡片大幅重叠形成一叠卡片；当前卡片位于最上层，其余卡片按距离依次靠后；卡片带圆角和投影；应用图标与放大的名称移到每张卡片左上角，隐藏原来的底部图标栏。安装后注销生效。
 Homepage: https://criwoma.github.io/siriai-repo/
 Maintainer: Crimowa
 Author: Crimowa
 Section: Tweaks
 Depends: firmware (>= 7.0), mobilesubstrate
-Installed-Size: 74
-Filename: pool/main/c/com.crimowa.stackedswitcher/StackedSwitcher_1.0.0_iphoneos-arm.deb
-Size: 14638
-MD5sum: feb04d1fb34dae01484a0d6c8fe84ee4
-SHA1: 017a4ab0f77a3f24761c3e5da758c8427cc8ccb3
-SHA256: 5f5d84c5a8e3b1b111c6b940dad5be39548ef24445950a0714721fe8dd9ee636
+Installed-Size: 78
+Filename: pool/main/c/com.crimowa.stackedswitcher/StackedSwitcher_1.1.0_iphoneos-arm.deb
+Size: 20962
+MD5sum: ab931685495a30ba6bcceb8c16352252
+SHA1: ace1a5687349ba59476814c78543ed9714b590d7
+SHA256: 25301a797ab7960a253edb10b47536b1546d51742326951755511835ed04662b
